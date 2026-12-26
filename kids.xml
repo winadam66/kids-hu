@@ -1,31 +1,31 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <tv generator-info-name="FreeEPG/2" generator-info-url="https://free-epg.de">
   <channel id="Minimax.hu">
-    <display-name>Minimax</display-name>
+    <display-name>HU - Minimax</display-name>
     <icon src="https://iptv-epg.org/images/8SI-G5FaUlGuOBIXCv2S_ugo9ov6s6klJyKkfEjwswvjY-OXEJiVUhVX-Ae1j_VsyRamKJp8rxRzBxOx3WCIUyWobWdkjrCE5Fy_631sXK2B" />
   </channel>
   <channel id="Nickelodeon.hu">
-    <display-name>Nickelodeon</display-name>
+    <display-name>HU - Nickelodeon</display-name>
     <icon src="https://iptv-epg.org/images/tf8uq_tOV6_XFZSk43q4M3vXJBnitFulK3fMe3nwBSrXdJqc7GuykVWhEJnGj4xe6bpYJo27GZ-GdLOr61i9VAgDcShqV9FiAY6qBuoNdOfdiWaEmA" />
   </channel>
   <channel id="DisneyChannel.hu">
-    <display-name>Disney Channel</display-name>
+    <display-name>HU - Disney Channel</display-name>
     <icon src="https://iptv-epg.org/images/LmOg6KE2GV973eeAdmn8H32soQD7hwvbkxohZxViQB-EW6ylqUqwHGWKiwFJMOZQpt9tplcOPuXZ80KWHKYopRAyTd7jvZ4WPStiSPNIyIIRHJG-Ghpb" />
   </channel>
   <channel id="JimJam.hu">
-    <display-name>JimJam</display-name>
+    <display-name>HU - JimJam</display-name>
     <icon src="https://iptv-epg.org/images/7ZSZ5Biu1Mo_8Lif90xcKqeC7_RuoOA0YwWXlZyz0zpJ5jy3MMOOumFRgWOLuUYGaCH-hBLV1slwhYjNPZR5ImttEdwxV57l7ed_wFP6iE4" />
   </channel>
   <channel id="NickJr.hu">
-    <display-name>Nick Jr.</display-name>
+    <display-name>HU - Nick Jr.</display-name>
     <icon src="https://iptv-epg.org/images/VrqPd3ZHZ1C8sd0OGPVhlnKFcDdcbWrMy-mPwHpl-B9tifxxf8-NSwIUMmjkWALpQQUJD4xPcjbJ9hS0bElVVhoqYv4MMMexwtWdDFtTuT4" />
   </channel>
   <channel id="TV2Kids.hu">
-    <display-name>TV2 Kids</display-name>
+    <display-name>HU - TV2 Kids</display-name>
     <icon src="https://iptv-epg.org/images/1yagjGlKuaUUR9hF8rr2b5u94wTo6oH8pR_TrDGHHFA1DU5k3lbVN3HVDjpjF2jnQw3oXGDIu6uyQE8IYM6jXeye85ZKw1PeCqkWIpkVxkc3" />
   </channel>
   <channel id="Nicktoons.hu">
-    <display-name>Nicktoons</display-name>
+    <display-name>HU - Nicktoons</display-name>
     <icon src="https://iptv-epg.org/images/MjvernNRSg0vEXErDTQ-0JgvNnyEheUQJDuDpsTK9HJqLGrIVv52wGN4HW-JJn0S0GTeVOVLItpY3RtPIQG7s-auUqJpOXxVIn8DzHufQxEaI54" />
   </channel>
   <programme start="20261224000000 +0100" stop="20261224003000 +0100" channel="Minimax.hu">
